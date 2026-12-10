@@ -108,7 +108,8 @@
     li + li, .oss li + li { margin-top: 1.5pt; }
     .entry p { margin-top: 0.5pt; }
     .job ul, .entry p, .oss li, .note, .skills dd { max-width: none; }
-    .skills { gap: 1.5pt 10pt; }
+    .skills { grid-template-columns: max-content 1fr; gap: 1.5pt 10pt; }
+    .skills dd + dt { margin-top: 0; }
     .close { margin-top: 8pt; padding: 0; background: none; font-size: 9pt; }
     .edu { grid-template-columns: max-content 1fr; gap: 0 10pt; align-items: baseline; }
     .edu h2 { margin: 0; }
@@ -130,7 +131,7 @@
       </div>
       <button class="pdf no-print" type="button" onclick="window.print()">Download PDF</button>
     </div>
-    <p class="summary"><span id="years">10</span> years building web products remotely for European clients in TypeScript, Python and PHP. I own what has to pass an audit: client-side encryption, authentication, and remediation for recurring third-party penetration tests. On my own time I build compiler tooling in Zig and Rust, including a JS/TS parser that passes all 3,966 test262 must-parse tests.</p>
+    <p class="summary"><span id="years">10</span> years building web products remotely for European clients in TypeScript, Python and PHP. I own what has to pass an audit: client-side encryption, authentication hardening, and remediation for recurring third-party penetration tests. On my own time I build compiler tooling in Zig and Rust, including a JS/TS parser that passes all 3,966 test262 must-parse tests.</p>
   </header>
 
   <section aria-labelledby="h-experience">
