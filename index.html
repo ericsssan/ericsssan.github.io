@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eric San, Senior Full-Stack Engineer (Application Security and Encryption)</title>
-<meta name="description" content="Eric San: senior full-stack engineer, 10 years remote for European clients. Owns client-side encryption, authentication and penetration-test remediation. Builds compiler-grade tooling in Zig and Rust.">
+<meta name="description" content="Eric San: senior full-stack engineer working remotely for European clients. Owns client-side encryption, authentication hardening and penetration-test remediation. Builds compiler tooling in Zig and Rust.">
 <style>
   :root {
     --ground: #ffffff;
@@ -76,7 +76,7 @@
 
   .close { margin-top: 64px; padding: 24px 28px; background: var(--tint); font-size: 17px; }
 
-  @media (max-width: 760px) {
+  @media screen and (max-width: 760px) {
     main { padding: 32px 20px 56px; }
     .top { flex-direction: column; gap: 20px; }
     h1 { font-size: 40px; }
@@ -131,7 +131,7 @@
       </div>
       <button class="pdf no-print" type="button" onclick="window.print()">Download PDF</button>
     </div>
-    <p class="summary"><span id="years">10</span> years building web products remotely for European clients in TypeScript, Python and PHP. I own what has to pass an audit: client-side encryption, authentication hardening, and remediation for recurring third-party penetration tests. On my own time I build compiler tooling in Zig and Rust, including a JS/TS parser that passes all 3,966 test262 must-parse tests.</p>
+    <p class="summary"><span id="years">10</span> years building web products remotely for European clients in TypeScript, Python and PHP. I own what has to pass external security review: client-side encryption, authentication hardening and penetration-test remediation. On my own time I build compiler tooling in Zig and Rust, including a JS/TS parser that passes all 3,966 test262 must-parse tests.</p>
   </header>
 
   <section aria-labelledby="h-experience">
@@ -142,15 +142,14 @@
           <h3>Senior Full-Stack Engineer, Altern8 Technologies</h3>
           <span class="when">Jun 2016 – Present · Remote</span>
         </div>
-        <p class="arc">Promoted from Full-Stack Engineer. Products for client companies across Europe, first commit to production.</p>
+        <p class="arc">Promoted from Full-Stack Engineer. Own architecture, code quality and CI/CD on client products across Europe.</p>
         <ul>
-          <li>Design the client-side cryptography and key handling for products that hold sensitive user data.</li>
+          <li>Design client-side encryption and key handling for products that hold sensitive user data.</li>
           <li>Own web-side remediation for recurring third-party pen tests, closing auth and session-handling findings each cycle.</li>
           <li>Set security requirements before code is written through team threat modeling each sprint.</li>
           <li>Write engineering answers for customer security questionnaires and enterprise due-diligence reviews.</li>
-          <li>Own architecture, code quality and CI/CD on client products in healthcare, sales and assessment.</li>
           <li>Moved legacy apps onto maintained frameworks, migrating production data off legacy PHP, and fixed slow reporting queries.</li>
-          <li>Review pull requests with an agent-assisted workflow, confirming each finding against a runnable harness before raising it.</li>
+          <li>Review pull requests with an agent-assisted workflow, confirming each finding against a runnable harness.</li>
         </ul>
       </div>
     </div>
@@ -161,23 +160,23 @@
     <div class="body">
       <div class="entry">
         <h3><a href="https://assetpass.app">AssetPass</a>, digital-legacy platform the server cannot read</h3>
-        <p>Re-architected client-side encryption into an isolated vault package in a Web Worker, keeping key material off the main thread; hardened encryption and authentication code alongside a much stricter Content-Security-Policy. <span class="stack">Next.js, TypeScript, Web Crypto API, Argon2id (WASM), WebAuthn passkeys.</span></p>
+        <p>Re-architected client-side encryption into an isolated Web Worker vault, keeping key material off the main thread; hardened encryption and auth code alongside a much stricter Content-Security-Policy. <span class="stack">Next.js, Argon2id, WebAuthn passkeys.</span></p>
       </div>
       <div class="entry">
         <h3><a href="https://jarvisasset.com">Jarvis Asset</a>, production RAG assistant over a fund’s research archive</h3>
-        <p>Full stack: microservices backend, hybrid retrieval (semantic and keyword search, reranked), automated document ingestion, encryption and hardened auth, and a mobile client. <span class="stack">Go, Python, React Native, Supabase/pgvector, Gemini, GCP.</span></p>
+        <p>Full stack: microservices, hybrid retrieval (semantic and keyword, reranked), automated document ingestion, encryption and hardened auth, and a mobile client. <span class="stack">Go, Python, pgvector, Gemini.</span></p>
       </div>
       <div class="entry">
         <h3><a href="https://www.asentaa.com">Asentaa</a>, multi-tenant candidate-assessment SaaS</h3>
-        <p>Rebuilt it from a legacy on-site tool: reworked the scoring engine and migrated existing data. <span class="stack">Laravel, React, Tailwind CSS.</span></p>
+        <p>Rebuilt it from a legacy on-site tool: reworked the scoring engine and migrated existing data. <span class="stack">Laravel, React.</span></p>
       </div>
       <div class="entry">
         <h3><a href="https://www.salesgoal.com">SalesGoal</a>, sales pipeline and forecasting platform</h3>
-        <p>Built the drag-and-drop pipeline boards and data-visualization dashboards. <span class="stack">Laravel, React, TypeScript, visx, Playwright.</span></p>
+        <p>Built the drag-and-drop pipeline boards and data-visualization dashboards. <span class="stack">Laravel, React, TypeScript.</span></p>
       </div>
       <div class="entry">
         <h3><a href="https://www.keyforcare.se">KeyForCare</a>, patient-feedback system for healthcare providers</h3>
-        <p>Automated report generation and distribution with caching and pre-computation; respondent contact data is encrypted in place and wiped after each survey cycle. <span class="stack">PHP, Laravel, MySQL, Redis.</span></p>
+        <p>Automated report generation and distribution with caching and pre-computation; respondent contact data is encrypted in place and wiped after each survey cycle. <span class="stack">Laravel, MySQL, Redis.</span></p>
       </div>
     </div>
   </section>
@@ -187,15 +186,15 @@
     <div class="body">
       <ul class="oss">
         <li><a href="https://github.com/ericsssan/es-parser">es-parser</a>: JS/TS/JSX parser in Zig passing 3,966/3,966 test262 must-parse and 19,120/19,136 TypeScript compiler tests.</li>
-        <li><a href="https://github.com/ericsssan/ez-checker">ez-checker</a>: the TypeScript type checker reimplemented in Zig. Matches tsc’s inferred type on 85.4% of 657,474 expressions in the TypeScript test corpus; CI fails on any regression.</li>
+        <li><a href="https://github.com/ericsssan/ez-checker">ez-checker</a>: TypeScript type checker rebuilt in Zig; matches tsc’s types on 85.4% of 657,474 test-corpus expressions.</li>
         <li><a href="https://github.com/ericsssan/ez">ez</a>: JS/TS linter in Zig; a zero-copy bridge runs unmodified ESLint plugins (292/292 core rules, 208/208 es-x, 43/43 n).</li>
-        <li><a href="https://github.com/ericsssan/zcov">zcov</a>: one-command code coverage for Zig on Linux and macOS, no external tools; LCOV, Cobertura and HTML output (v0.2.0).</li>
-        <li><a href="https://github.com/ericsssan/zquic">zquic</a> and <a href="https://github.com/ericsssan/zhttp3">zhttp3</a>: dependency-free Sans-I/O QUIC (TLS 1.3, 0-RTT), interop-tested against 11 QUIC clients, plus HTTP/3 and QPACK.</li>
-        <li><a href="https://github.com/ericsssan/san">san</a>: static analyzer for unsafe Rust; a rustc MIR driver running dataflow and typestate analysis with 130+ checkers.</li>
+        <li><a href="https://github.com/ericsssan/zcov">zcov</a>: one-command code coverage for Zig on Linux and macOS, no external tools (v0.2.0).</li>
+        <li><a href="https://github.com/ericsssan/zquic">zquic</a> and <a href="https://github.com/ericsssan/zhttp3">zhttp3</a>: dependency-free Sans-I/O QUIC (TLS 1.3, 0-RTT) interop-tested against 11 QUIC clients, plus HTTP/3.</li>
+        <li><a href="https://github.com/ericsssan/san">san</a>: static analyzer for unsafe Rust using MIR dataflow and typestate analysis, with 130+ checkers.</li>
         <li><a href="https://github.com/ericsssan/zbc">zbc</a>: finds Zig use-after-free, double-free, leak and cleanup bugs with no annotations (45 rules).</li>
-        <li><a href="https://github.com/ericsssan/ic-fuzzer">ic-fuzzer</a>: diagnoses and fixes V8 megamorphic deoptimizations in Node, with a CI gate against regressions.</li>
+        <li><a href="https://github.com/ericsssan/ic-fuzzer">ic-fuzzer</a>: diagnoses and fixes V8 megamorphic deoptimizations in Node.</li>
       </ul>
-      <p class="note">Built to learn compiler, analysis and protocol internals. Agent-first: one agent per issue in parallel git worktrees, every change gated on differential tests against the reference suites.</p>
+      <p class="note">Built to learn compiler, analysis and protocol internals. Agent-first; every change is differential-tested against the reference suites.</p>
     </div>
   </section>
 
@@ -203,11 +202,11 @@
     <h2 id="h-skills">Skills</h2>
     <div class="body">
       <dl class="skills">
-        <dt>Security</dt><dd>End-to-end and client-side encryption, key management, Web Crypto, WebAuthn passkeys, CSP, threat modeling, pen-test remediation, security questionnaires, GDPR</dd>
-        <dt>Product stack</dt><dd>TypeScript, React, Next.js, React Native (Expo), Vue; Python, Django; PHP, Laravel; Go; Node.js</dd>
-        <dt>Data and cloud</dt><dd>PostgreSQL, pgvector, MySQL, Redis; Azure AKS, GCP, AWS, Supabase, Kubernetes, Docker, Terraform</dd>
-        <dt>Testing and ops</dt><dd>Playwright, Vitest, Jest, pytest, Pest; Sentry, Datadog, New Relic</dd>
-        <dt>Systems and AI</dt><dd>Zig, Rust, SQL; parsers, type checkers, static analysis; RAG, Gemini; Claude Code, MCP servers</dd>
+        <dt>Security</dt><dd>End-to-end and client-side encryption, key management, Web Crypto, WebAuthn passkeys, CSP, threat modeling, pen-test remediation, GDPR</dd>
+        <dt>Product stack</dt><dd>TypeScript, React, Next.js, React Native, Node.js; Python, Django; PHP, Laravel; Go</dd>
+        <dt>Data and cloud</dt><dd>PostgreSQL, pgvector, MySQL, Redis; GCP, Azure AKS, AWS, Kubernetes, Docker, Terraform</dd>
+        <dt>Testing and ops</dt><dd>Playwright, Vitest, pytest; Sentry, Datadog, New Relic</dd>
+        <dt>Systems and AI</dt><dd>Zig, Rust, SQL; RAG, Gemini; Claude Code, MCP servers</dd>
       </dl>
     </div>
   </section>
