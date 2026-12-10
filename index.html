@@ -159,11 +159,11 @@
     <div class="body">
       <div class="entry">
         <h3><a href="https://assetpass.app">AssetPass</a>, zero-knowledge digital-legacy platform</h3>
-        <p>Re-architected client-side encryption into an isolated Web Worker so keys stay off the main thread, and hardened the encryption and authentication code alongside a stricter Content Security Policy. <span class="stack">Next.js, Argon2id, WebAuthn passkeys.</span></p>
+        <p>Re-architected client-side encryption into an isolated part of the app so keys never reach the rest of it, and hardened the encryption and authentication code alongside a stricter Content Security Policy. <span class="stack">Next.js, WebAuthn passkeys.</span></p>
       </div>
       <div class="entry">
         <h3><a href="https://jarvisasset.com">Jarvis Asset</a>, production AI assistant (RAG) over a fund’s research archive</h3>
-        <p>Built it across the stack: microservices backend, hybrid search (semantic and keyword search, reranked), automated document ingestion, encryption, hardened authentication and a mobile app. <span class="stack">Go, Python, pgvector, Gemini.</span></p>
+        <p>Built it across the stack: microservices backend, AI search over the archive, automated document ingestion, encryption, hardened authentication and a mobile app. <span class="stack">Go, Python, Gemini.</span></p>
       </div>
       <div class="entry">
         <h3><a href="https://www.asentaa.com">Asentaa</a>, multi-tenant candidate-assessment SaaS</h3>
@@ -185,14 +185,14 @@
     <div class="body">
       <ul class="oss">
         <li><a href="https://github.com/ericsssan/es-parser">es-parser</a>: JavaScript, TypeScript and JSX parser in Zig. Passes 19,120 of 19,136 TypeScript compiler tests.</li>
-        <li><a href="https://github.com/ericsssan/ez-checker">ez-checker</a>: TypeScript’s type checker rebuilt in Zig. Infers the same type as the official compiler for 85.4% of 657,474 expressions in TypeScript’s test suite.</li>
-        <li><a href="https://github.com/ericsssan/ez">ez</a>: JavaScript/TypeScript linter in Zig that runs existing ESLint plugins unchanged. Passes 292/292 ESLint core rules, 208/208 eslint-plugin-es-x and 43/43 eslint-plugin-n.</li>
+        <li><a href="https://github.com/ericsssan/ez-checker">ez-checker</a>: TypeScript’s type checker rebuilt in Zig. Matches the official TypeScript compiler on 85% of its test suite.</li>
+        <li><a href="https://github.com/ericsssan/ez">ez</a>: JavaScript/TypeScript linter in Zig that runs existing ESLint plugins unchanged, including all 292 of ESLint’s core rules.</li>
         <li><a href="https://github.com/ericsssan/zcov">zcov</a>: code coverage for Zig in one command on Linux and macOS, with no external tools. Released v0.2.0.</li>
-        <li><a href="https://github.com/ericsssan/zquic">zquic</a> and <a href="https://github.com/ericsssan/zhttp3">zhttp3</a>: QUIC and HTTP/3 in Zig with TLS 1.3 and no dependencies. Tested for interoperability against 11 QUIC clients.</li>
+        <li><a href="https://github.com/ericsssan/zquic">zquic</a> and <a href="https://github.com/ericsssan/zhttp3">zhttp3</a>: QUIC and HTTP/3 in Zig with TLS 1.3 and no dependencies. Works with 11 other QUIC implementations.</li>
         <li><a href="https://github.com/ericsssan/san">san</a>: static analyzer that finds undefined-behavior bugs in unsafe Rust, with 130+ checkers.</li>
-        <li><a href="https://github.com/ericsssan/zbc">zbc</a>: finds use-after-free, double-free, leak and cleanup bugs in Zig without code annotations, with 45 rules.</li>
+        <li><a href="https://github.com/ericsssan/zbc">zbc</a>: finds memory bugs (use-after-free, leaks) in Zig code automatically.</li>
       </ul>
-      <p class="note">Built to learn how compilers, analyzers and network protocols work. Written with AI coding agents (Claude Code), with every change checked automatically against the standard conformance tests.</p>
+      <p class="note">Built to learn how compilers, analyzers and network protocols work. Written with AI coding agents, with every change tested automatically.</p>
     </div>
   </section>
 
@@ -202,9 +202,9 @@
       <dl class="skills">
         <dt>Security</dt><dd>End-to-end encryption, Web Crypto API, secure development lifecycle, GDPR and data minimization</dd>
         <dt>Frameworks</dt><dd>Django, Node.js, React Native</dd>
-        <dt>Data and cloud</dt><dd>PostgreSQL, SQL; Google Cloud, Azure (AKS), AWS, Kubernetes, Docker, Terraform</dd>
+        <dt>Data and cloud</dt><dd>PostgreSQL; Google Cloud, Azure, AWS, Kubernetes, Docker, Terraform</dd>
         <dt>Testing and monitoring</dt><dd>Playwright, Vitest, pytest; Sentry, Datadog, New Relic</dd>
-        <dt>AI tooling</dt><dd>MCP servers (connecting AI agents to tools and data)</dd>
+        <dt>AI tooling</dt><dd>Claude Code, MCP</dd>
       </dl>
     </div>
   </section>
